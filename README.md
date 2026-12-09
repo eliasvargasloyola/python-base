@@ -50,6 +50,8 @@ Actualmente el proyecto incluye ejercicios relacionados con:
 - Manejo de datos simples
 - Análisis básico de información
 - Impresión de resultados en consola
+- Comprehensions (listas y diccionarios)
+- Slicing de listas
 
 A medida que avance el aprendizaje, este repositorio puede crecer con nuevos temas como:
 
@@ -64,9 +66,11 @@ A medida que avance el aprendizaje, este repositorio puede crecer con nuevos tem
 - Automatización
 - Buenas prácticas de desarrollo
 
-## Estructura inicial
+## Estructura del proyecto
 
 python-bases/
+├── practices/
+│   └── comprehensions_and_slicing.py
 ├── main.py
 ├── .gitignore
 └── README.md
@@ -78,6 +82,14 @@ Este proyecto utiliza **Python 3**.
 Para ejecutar el archivo principal:
 
 python main.py
+
+Para ejecutar archivos de práctica específicos:
+
+python practices/nombre_del_archivo.py
+
+Por ejemplo:
+
+python practices/comprehensions_and_slicing.py
 
 Si estás usando un entorno virtual, actívalo antes de ejecutar el proyecto.
 
