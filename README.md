@@ -36,24 +36,60 @@ Dominar Python permite trabajar con herramientas como:
 
 Antes de usar estas herramientas de forma avanzada, es fundamental entender bien las bases del lenguaje.
 
-## Contenido del proyecto
+## Contenido actual del proyecto
 
-Actualmente el proyecto incluye ejercicios relacionados con:
+Actualmente el repositorio incluye dos bloques principales de práctica:
 
-- Variables
-- Tipos de datos
-- Listas
-- Diccionarios
-- Condicionales
-- Bucles
+### 1) `main.py` — Transaction Analyzer V2
+
+Script principal para analizar una colección de transacciones financieras usando estructuras básicas de Python.
+
+Incluye prácticas de:
+
+- Variables y tipos de datos
+- Listas, diccionarios y conjuntos (`set`)
+- Condicionales y bucles
 - Funciones
-- Manejo de datos simples
-- Análisis básico de información
-- Impresión de resultados en consola
-- Comprehensions (listas y diccionarios)
-- Slicing de listas
+- Copias de colecciones y validación de mutabilidad
+- Ordenamiento con `sort` y `key`
+- Cálculo de métricas agregadas
+- Impresión de reportes en consola con formato
 
-A medida que avance el aprendizaje, este repositorio puede crecer con nuevos temas como:
+Funcionalidades implementadas en el análisis:
+
+- Conteo de transacciones totales, ingresos y gastos
+- Cálculo de ingresos totales, gastos totales y balance disponible
+- Identificación de categorías únicas
+- Listado de IDs de ingresos y gastos
+- Agrupación de gastos por categoría
+- Orden de transacciones por monto absoluto
+- Top 3 gastos individuales
+- Cálculo de gasto promedio
+- Detección de transacciones duplicadas por `id`
+- Validación de que la colección original no se modifica
+- Identificación del gasto más alto
+
+Además, `main.py` incluye casos de prueba manuales (`CP01` a `CP06`) para validar escenarios como:
+
+- Procesamiento normal
+- Colección vacía
+- Solo ingresos
+- Solo gastos
+- Transacciones con monto cero
+- Transacciones duplicadas
+
+### 2) `practices/comprehensions_and_slicing.py`
+
+Ejercicio enfocado en:
+
+- List comprehensions
+- Dictionary comprehensions
+- Filtros en comprehensions
+- Slicing de listas (inicio, fin e inversión)
+
+## Próximos temas
+
+Este repositorio seguirá creciendo con nuevas prácticas, por ejemplo:
 
 - Manejo de archivos
 - Programación orientada a objetos
@@ -79,11 +115,11 @@ python-bases/
 
 Este proyecto utiliza **Python 3**.
 
-Para ejecutar el archivo principal:
+Para ejecutar el analizador de transacciones:
 
 python main.py
 
-Para ejecutar archivos de práctica específicos:
+Para ejecutar ejercicios de práctica específicos:
 
 python practices/nombre_del_archivo.py
 
@@ -101,9 +137,10 @@ En macOS/Linux:
 
 source .venv/bin/activate
 
-Luego ejecuta:
+Luego ejecuta cualquiera de los scripts:
 
 python main.py
+python practices/comprehensions_and_slicing.py
 
 ## Filosofía de aprendizaje
 
@@ -144,9 +181,13 @@ Este repositorio es el punto de partida de ese camino.
 
 ## Estado del proyecto
 
-Proyecto en progreso.
+Proyecto en progreso con avances en:
 
-Se irá actualizando conforme avance mi aprendizaje y agregue nuevos ejercicios, conceptos y prácticas.
+- Análisis de datos básicos en consola
+- Comprehensions y slicing
+- Diseño de casos de prueba manuales para distintos escenarios
+
+Se irá actualizando conforme avance el aprendizaje y se agreguen nuevos ejercicios, conceptos y prácticas.
 
 ## Autor
 
